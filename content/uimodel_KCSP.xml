@@ -1,0 +1,1037 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="KCSP" info="Adatszolgáltatás a tárgyhónapban családi pótlék folyósításával érintett magánszemélyek adatairól" mainDocumentId="KCSPA" major="0" minor="19" mukodesiMod="NORMAL" name="KCSP kötegelt nyomtatvány" templateType="multi" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Adatszolgáltatás a tárgyhónapban családi pótlék folyósításával érintett magánszemélyek adatairól" webName="KCSP" webOnell="false">
+    <Form id="KCSPA" name="KCSPA" webDefaultLength="4" webInfo="Adatszolgáltatás a tárgyhónapban családi pótlék folyósításával érintett magánszemélyek adatairól" webName="KCSPA">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120002" name="Adatszolgáltató adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoszam" webLength="2" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C002A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nev" webLength="10" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="75" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120005" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C021A</Fid>
+            <Fid>0A0001C022A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C021A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_neve" webLength="8" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C022A" label="Telefonszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_telefonszama" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="18" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120006" name="Adatszolgáltatás jellemzői" wId="FG3">
+            <Fid>0A0001C023A</Fid>
+            <Fid>35792</Fid>
+            <Fid>0A0001C024A</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_I1_IG1">
+                        <Field id="35792" label="Időszak (év - hónap)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="idoszak_evho_ONYA" webLength="2" wId="FG3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="####-##" maxLength="7" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="0A0001C024A" label="Ellátásban részesülő természetes személyek száma" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="szemelyek_szama" webLength="2" wId="FG3_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="#######" maxLength="7" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120005</FieldGroupId>
+                    <FieldGroupId>120006</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="error">
+            <CalcId>7</CalcId>
+            <Msg>[Nyomtatvány] [KCSPA] A kontroll-adatszolgáltatás csak úgy adható be, ha legalább egy magánszemélyes lap (M) ki van töltve. Kérjük, vegye igénybe a mezők újraszámítási lehetőségét! (Hibakód=&lt;913080/M027&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>13</CalcId>
+            <Msg>[Nyomtatvány] [KCSPA] A (B) blokkban az adatszolgáltatással érintett év és hónap kötelezően kitöltendő. A dátum nem lehet korábbi 2021. év 11. hónál, és nem lehet későbbi a benyújtás hónapjánál. (Hibakód=&lt;913081/M028&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>1</CalcId>
+            <Msg>[KCSPA] Az adatszolgáltató adószáma kötelezően kitöltendő! (Hibakód=&lt;913077/M001&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>8</CalcId>
+            <Msg>[KCSPA] Az adószám hibás. (Hibakód=&lt;940661/M063&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>9</CalcId>
+            <CalcId>2</CalcId>
+            <Msg>[KCSPA] Az adatszolgáltató nevét kötelező kitölteni.  (Hibakód=&lt;913079/M013&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>4</CalcId>
+            <CalcId>5</CalcId>
+            <Msg>[KCSPA] A (B) blokkban az adatszolgáltatással érintett év és hónap kötelezően kitöltendő. A dátum nem lehet korábbi 2021. év 11. hónál, és nem lehet későbbi a benyújtás hónapjánál. (Hibakód=&lt;913081/M028&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>11</CalcId>
+            <Msg>. (Hibakód=&lt;11/&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120005</SearchFieldGroupId>
+        <SearchFieldGroupId>120006</SearchFieldGroupId>
+    </Form>
+    <Form id="KCSPM" name="KCSPM" webDefaultLength="4" webInfo="Adatszolgáltatás a tárgyhónapban családi pótlék folyósításával érintett magánszemélyek adatairól" webName="KCSPM">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynGroup chainId="120025">
+            <ButtonText name="add" value="900000"/>
+            <ButtonText name="remove" value="900001"/>
+            <ButtonText name="n_element" value="900002"/>
+        </DynGroup>
+        <DynamicStructure id="120026" maxCount="999">
+            <PartIndex fgId="120026" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120002" name="Adatszolgáltató adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I2">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I2_IG1">
+                        <Field id="0A0001C001A" label="Adószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_adatszolgaltato_adoszam" webLength="2" wId="FG1_G1_I2_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG1_G1_I2_IG2">
+                        <Field id="0A0001C002A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_adatszolgaltato_nev" webLength="10" wId="FG1_G1_I2_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120003" name="Ellátásban részesülő természetes személy adatai" wId="FG2">
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Fid>0A0001C007A</Fid>
+            <Fid>0A0001C008A</Fid>
+            <Fid>0A0001C009A</Fid>
+            <Fid>0A0001C010A</Fid>
+            <Fid>0A0001C011A</Fid>
+            <Fid>0A0001C012A</Fid>
+            <Fid>0A0001C013A</Fid>
+            <Fid>0A0001C014A</Fid>
+            <Fid>0A0001C015A</Fid>
+            <Fid>0A0001C016A</Fid>
+            <Fid>0A0001C017A</Fid>
+            <Fid>0A0001C018A</Fid>
+            <Fid>0A0001C019A</Fid>
+            <Fid>0A0001C020A</Fid>
+            <Fid>0A0001C021A</Fid>
+            <Fid>0A0001C022A</Fid>
+            <Fid>0A0001C023A</Fid>
+            <Fid>0A0001C024A</Fid>
+            <Fid>0A0001C025A</Fid>
+            <Fid>0A0001C026A</Fid>
+            <Fid>0A0001C027A</Fid>
+            <Fid>0A0001C028A</Fid>
+            <Fid>0A0001C029A</Fid>
+            <Fid>0A0001C030A</Fid>
+            <Fid>0A0001C031A</Fid>
+            <Fid>0A0001C032A</Fid>
+            <Fid>0A0001C033A</Fid>
+            <Fid>0A0001C034A</Fid>
+            <Fid>0A0001C035A</Fid>
+            <Fid>0A0001C036A</Fid>
+            <Fid>0A0001C037A</Fid>
+            <Fid>0A0001C038A</Fid>
+            <Fid>0A0001C039A</Fid>
+            <Fid>0A0001C040A</Fid>
+            <Fid>0A0001C041A</Fid>
+            <Fid>0A0001C042A</Fid>
+            <Fid>0A0001C043A</Fid>
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Fid>0A0001D004A</Fid>
+            <Fid>0A0001D005A</Fid>
+            <Fid>0A0001D006A</Fid>
+            <Fid>0A0001D010A</Fid>
+            <Fid>0A0001D008A</Fid>
+            <Fid>0A0001D007A</Fid>
+            <Fid>0A0001D011A</Fid>
+            <Fid>0A0001D012A</Fid>
+            <Fid>0A0001D009A</Fid>
+            <Fid>0A0001D013A</Fid>
+            <Fid>0A0001D014A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I2">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I2_IG1">
+                        <Field id="0A0001C003A" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_adoazonosito_jel" webLength="3" wId="FG2_G1_I2_IG1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I2_IG2">
+                        <Field id="0A0001C004A" label="Technikai azonosítója" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_technikai_azonosito" webLength="3" wId="FG2_G1_I2_IG2_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I2_IG3">
+                        <Field id="0A0001C005A" label="Társadalombiztosítási/képzett azonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_taj" webLength="3" wId="FG2_G1_I2_IG3_F1" calculated="false" default="false" irids="5" mask="TAJ-###-###-###" maxLength="15" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G2">
+                <Layout type="INLINE" wId="FG2_G2_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_G2_I1_IG1">
+                        <Field id="0A0001C006A" label="Titulusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_titulus" webLength="2" wId="FG2_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG2_G2_I1_IG2">
+                        <Field id="0A0001C007A" label="Családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_vnev" webLength="5" wId="FG2_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG2_G2_I1_IG3">
+                        <Field id="0A0001C008A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_knev" webLength="5" wId="FG2_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G3">
+                <Layout type="INLINE" wId="FG2_G3_I1">
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG2_G3_I1_IG1">
+                        <Field id="0A0001C009A" label="Születési családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_szul_vnev" webLength="5" wId="FG2_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG2_G3_I1_IG2">
+                        <Field id="0A0001C010A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_szul_knev" webLength="5" wId="FG2_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G4">
+                <Layout type="INLINE" wId="FG2_G4_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_G4_I1_IG1">
+                        <Field id="0A0001C011A" label="Születési helye" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_szul_hely" webLength="2" wId="FG2_G4_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_G4_I1_IG2">
+                        <Field id="0A0001C012A" label="Születési ideje" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="folap_szul_ido" webLength="2" wId="FG2_G4_I1_IG2_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG3">
+                        <Field id="0A0001C013A" label="Anyja születési családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_anyja_szul_vnev" webLength="4" wId="FG2_G4_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG4">
+                        <Field id="0A0001C014A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_anyja_szul_knev" webLength="4" wId="FG2_G4_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Lakcíme" type="SUBTITLE" wId="FG2_ST5">
+                <Layout type="GROUP" wId="FG2_ST5_G1">
+                    <Layout type="INLINE" wId="FG2_ST5_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST5_G1_I1_IG1">
+                            <Field id="0A0001C015A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_levelezesi_iranyitosz" webLength="2" wId="FG2_ST5_G1_I1_IG1_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG2_ST5_G1_I1_IG2">
+                            <Field id="0A0001C016A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_levelezesi_varos" webLength="7" wId="FG2_ST5_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST5_G2">
+                    <Layout type="INLINE" wId="FG2_ST5_G2_I1">
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG2_ST5_G2_I1_IG1">
+                            <Field id="0A0001C017A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_levelezesi_kozter_nev" webLength="5" wId="FG2_ST5_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_ST5_G2_I1_IG2">
+                            <Field id="0A0001C018A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_levelezesi_kozter_jell" webLength="3" wId="FG2_ST5_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_ST5_G2_I1_IG3">
+                            <Field id="0A0001C019A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_levelezesi_hazszam" webLength="3" wId="FG2_ST5_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST5_G3">
+                    <Layout type="INLINE" wId="FG2_ST5_G3_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST5_G3_I1_IG1">
+                            <Field id="0A0001C020A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_levelezesi_epulet" webLength="2" wId="FG2_ST5_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST5_G3_I1_IG2">
+                            <Field id="0A0001C021A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_levelezesi_lepcsohaz" webLength="2" wId="FG2_ST5_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST5_G3_I1_IG3">
+                            <Field id="0A0001C022A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_levelezesi_emelet" webLength="2" wId="FG2_ST5_G3_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST5_G3_I1_IG4">
+                            <Field id="0A0001C023A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_levelezesi_ajto" webLength="2" wId="FG2_ST5_G3_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Tartózkodási helye" type="SUBTITLE" wId="FG2_ST6">
+                <Layout type="GROUP" wId="FG2_ST6_G1">
+                    <Layout type="INLINE" wId="FG2_ST6_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST6_G1_I1_IG1">
+                            <Field id="0A0001C024A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_tartozkodasi_iranyitosz" webLength="2" wId="FG2_ST6_G1_I1_IG1_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG2_ST6_G1_I1_IG2">
+                            <Field id="0A0001C025A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_tartozkodasi_varos" webLength="7" wId="FG2_ST6_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST6_G2">
+                    <Layout type="INLINE" wId="FG2_ST6_G2_I1">
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG2_ST6_G2_I1_IG1">
+                            <Field id="0A0001C026A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_tartozkodasi_kozter_nev" webLength="5" wId="FG2_ST6_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_ST6_G2_I1_IG2">
+                            <Field id="0A0001C027A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_tartozkodasi_kozter_jell" webLength="3" wId="FG2_ST6_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_ST6_G2_I1_IG3">
+                            <Field id="0A0001C028A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_tartozkodasi_hazszam" webLength="3" wId="FG2_ST6_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST6_G3">
+                    <Layout type="INLINE" wId="FG2_ST6_G3_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST6_G3_I1_IG1">
+                            <Field id="0A0001C029A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_tartozkodasi_epulet" webLength="2" wId="FG2_ST6_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST6_G3_I1_IG2">
+                            <Field id="0A0001C030A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_tartozkodasi_lepcsohaz" webLength="2" wId="FG2_ST6_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST6_G3_I1_IG3">
+                            <Field id="0A0001C031A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_tartozkodasi_emelet" webLength="2" wId="FG2_ST6_G3_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST6_G3_I1_IG4">
+                            <Field id="0A0001C032A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_tartozkodasi_ajto" webLength="2" wId="FG2_ST6_G3_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Külföldi címe" type="SUBTITLE" wId="FG2_ST7">
+                <Layout type="GROUP" wId="FG2_ST7_G1">
+                    <Layout type="INLINE" wId="FG2_ST7_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST7_G1_I1_IG1">
+                            <Field id="0A0001C033A" label="Külföldi cím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="folap_kulfoldi_kulfoldi" webLength="2" wId="FG2_ST7_G1_I1_IG1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG2_ST7_G1_I1_IG2">
+                            <Field id="0A0001C034A" label="Ország" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_orszag" webLength="7" wId="FG2_ST7_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST7_G2">
+                    <Layout type="INLINE" wId="FG2_ST7_G2_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST7_G2_I1_IG1">
+                            <Field id="0A0001C035A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_iranyitosz" webLength="2" wId="FG2_ST7_G2_I1_IG1_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG2_ST7_G2_I1_IG2">
+                            <Field id="0A0001C036A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_varos" webLength="7" wId="FG2_ST7_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST7_G3">
+                    <Layout type="INLINE" wId="FG2_ST7_G3_I1">
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG2_ST7_G3_I1_IG1">
+                            <Field id="0A0001C037A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_kozter_nev" webLength="5" wId="FG2_ST7_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_ST7_G3_I1_IG2">
+                            <Field id="0A0001C038A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_kozter_jell" webLength="3" wId="FG2_ST7_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_ST7_G3_I1_IG3">
+                            <Field id="0A0001C039A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_hazszam" webLength="3" wId="FG2_ST7_G3_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST7_G4">
+                    <Layout type="INLINE" wId="FG2_ST7_G4_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST7_G4_I1_IG1">
+                            <Field id="0A0001C040A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_epulet" webLength="2" wId="FG2_ST7_G4_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST7_G4_I1_IG2">
+                            <Field id="0A0001C041A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_lepcsohaz" webLength="2" wId="FG2_ST7_G4_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST7_G4_I1_IG3">
+                            <Field id="0A0001C042A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_emelet" webLength="2" wId="FG2_ST7_G4_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST7_G4_I1_IG4">
+                            <Field id="0A0001C043A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="folap_kulfoldi_ajto" webLength="2" wId="FG2_ST7_G4_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Az ellátásban részesülő belföldi pénzforgalmi vagy fizetési számlaszáma" type="SUBTITLE" wId="FG2_ST8">
+                <Layout type="GROUP" wId="FG2_ST8_G1">
+                    <Layout type="INLINE" wId="FG2_ST8_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_ST8_G1_I1_IG1">
+                            <Field id="0A0001D001A" label="Számlaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="pf_jelzőszám" webLength="4" wId="FG2_ST8_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-" maxLength="9" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG2_ST8_G1_I1_IG2">
+                            <Field ariaText="Az ellátásban részesülő belföldi pénzforgalmi vagy fizetési számlaszáma" id="0A0001D002A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="pf_alszámlaszám" webLength="6" wId="FG2_ST8_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########-########" maxLength="17" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Belföldi postai utalási cím" type="SUBTITLE" wId="FG2_ST9">
+                <Layout type="GROUP" wId="FG2_ST9_G1">
+                    <Layout type="INLINE" wId="FG2_ST9_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST9_G1_I1_IG1">
+                            <Field id="0A0001D003A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="pu_irszám" webLength="2" wId="FG2_ST9_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="####" maxLength="4" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG2_ST9_G1_I1_IG2">
+                            <Field id="0A0001D004A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="pu_város" webLength="5" wId="FG2_ST9_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG2_ST9_G1_I1_IG3">
+                            <Field id="0A0001D005A" label="Közterület neve, jellege, hsz.,ép.,lh.,em.,ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="pu_címtöbbi" webLength="5" wId="FG2_ST9_G1_I1_IG3_F1" calculated="false" default="false" irids="8" mask="########################" maxLength="24" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Az ellátásban részesülő külföldi pénzforgalmi vagy fizetési számlájának adatai" type="SUBTITLE" wId="FG2_ST10">
+                <Layout type="GROUP" wId="FG2_ST10_G1">
+                    <Layout type="INLINE" wId="FG2_ST10_G1_I1">
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG2_ST10_G1_I1_IG1">
+                            <Field id="0A0001D006A" label="Külföldi számla tulajdonosának neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="külföldi_bank_szlatulajdonos" webLength="12" wId="FG2_ST10_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST10_G2">
+                    <Layout type="INLINE" wId="FG2_ST10_G2_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST10_G2_I1_IG1">
+                            <Field id="0A0001D010A" label="Országkód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="okód" webLength="2" wId="FG2_ST10_G2_I1_IG1_F1" calculated="false" default="false" irids="5" mask="##" maxLength="2" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_ST10_G2_I1_IG2">
+                            <Field id="0A0001D008A" label="SWIFT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="swift" webLength="3" wId="FG2_ST10_G2_I1_IG2_F1" calculated="false" default="false" irids="5" mask="###########" maxLength="11" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_ST10_G2_I1_IG3">
+                            <Field id="0A0001D007A" label="IBAN formátum jelölése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="iban" webLength="4" wId="FG2_ST10_G2_I1_IG3_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST10_G3">
+                    <Layout type="INLINE" wId="FG2_ST10_G3_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_ST10_G3_I1_IG1">
+                            <Field id="0A0001D011A" label="Devizanem kódja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="devizanem" webLength="2" wId="FG2_ST10_G3_I1_IG1_F1" calculated="false" default="false" irids="1" mask="###" maxLength="3" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_ST10_G3_I1_IG2">
+                            <Field id="0A0001D012A" label="Devizanem megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="deviza" webLength="3" wId="FG2_ST10_G3_I1_IG2_F1" calculated="true" default="false" irids="8" maxLength="20" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_ST10_G4">
+                    <Layout type="INLINE" wId="FG2_ST10_G4_I1">
+                        <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG2_ST10_G4_I1_IG1">
+                            <Field id="0A0001D009A" label="Külföldi fizetési számlaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="külföldi_számla" webLength="6" wId="FG2_ST10_G4_I1_IG1_F1" calculated="false" default="false" irids="5" mask="################################" maxLength="32" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG2_ST10_G4_I1_IG2">
+                            <Field id="0A0001D013A" label="Külföldi számlát vezető pénzügyi szolgáltató neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="külf_szolgáltatónév" webLength="12" wId="FG2_ST10_G4_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG2_ST10_G4_I1_IG3">
+                            <Field id="0A0001D014A" label="Külföldi számlát vezető pénzügyi szolgáltató címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="külföldi_bank_cím" webLength="12" wId="FG2_ST10_G4_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120025" chainView="VERTICAL" defaultGroup="false" index="2" maxCount="999" nextId="120026" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120026" name="Ellátásra jogosító természetes személy adatai" wId="FG3">
+            <Fid>0BXXXXC001A</Fid>
+            <Fid>0BXXXXC002A</Fid>
+            <Fid>0BXXXXC003A</Fid>
+            <Fid>0BXXXXC004A</Fid>
+            <Fid>0BXXXXC005A</Fid>
+            <Fid>0BXXXXC006A</Fid>
+            <Fid>0BXXXXC007A</Fid>
+            <Fid>0BXXXXC008A</Fid>
+            <Fid>0BXXXXC009A</Fid>
+            <Fid>0BXXXXC010A</Fid>
+            <Fid>0BXXXXC011A</Fid>
+            <Fid>0BXXXXC012A</Fid>
+            <Fid>0BXXXXC013A</Fid>
+            <Fid>0BXXXXC014A</Fid>
+            <Fid>0BXXXXC015A</Fid>
+            <Fid>0BXXXXC016A</Fid>
+            <Fid>0BXXXXC017A</Fid>
+            <Fid>0BXXXXC018A</Fid>
+            <Fid>0BXXXXC019A</Fid>
+            <Fid>0BXXXXC020A</Fid>
+            <Fid>0BXXXXC021A</Fid>
+            <Fid>0BXXXXC022A</Fid>
+            <Fid>0BXXXXC023A</Fid>
+            <Fid>0BXXXXC024A</Fid>
+            <Fid>0BXXXXC025A</Fid>
+            <Fid>0BXXXXC026A</Fid>
+            <Fid>0BXXXXC027A</Fid>
+            <Fid>0BXXXXC028A</Fid>
+            <Fid>0BXXXXC029A</Fid>
+            <Fid>0BXXXXC030A</Fid>
+            <Fid>0BXXXXC031A</Fid>
+            <Fid>0BXXXXC032A</Fid>
+            <Fid>0BXXXXC033A</Fid>
+            <Fid>0BXXXXC034A</Fid>
+            <Fid>0BXXXXC035A</Fid>
+            <Fid>0BXXXXC036A</Fid>
+            <Fid>0BXXXXC037A</Fid>
+            <Fid>0BXXXXC038A</Fid>
+            <Fid>0BXXXXC039A</Fid>
+            <Fid>0BXXXXC040A</Fid>
+            <Fid>0BXXXXC041A</Fid>
+            <Fid>0BXXXXD001A</Fid>
+            <Fid>0BXXXXD002A</Fid>
+            <Fid>0BXXXXD004A</Fid>
+            <Fid>0BXXXXD00501A</Fid>
+            <Fid>0BXXXXD00502A</Fid>
+            <Fid>0BXXXXD006A</Fid>
+            <Fid>0BXXXXD007A</Fid>
+            <Fid>0BXXXXD00500A</Fid>
+            <Fid>0BXXXXD00503A</Fid>
+            <Fid>0BXXXXD00504A</Fid>
+            <Fid>0BXXXXE001A</Fid>
+            <Fid>0BXXXXE002A</Fid>
+            <Fid>0BXXXXE003A</Fid>
+            <Fid>0BXXXXE004A</Fid>
+            <Fid>0BXXXXE005A</Fid>
+            <Fid>0BXXXXE006A</Fid>
+            <Fid>0BXXXXE007A</Fid>
+            <Fid>0BXXXXE008A</Fid>
+            <Fid>0BXXXXE009A</Fid>
+            <Fid>0BXXXXE010A</Fid>
+            <Fid>0BXXXXE011A</Fid>
+            <Fid>0BXXXXE012A</Fid>
+            <Fid>0BXXXXE013A</Fid>
+            <Fid>0BXXXXE014A</Fid>
+            <Fid>0BXXXXE015A</Fid>
+            <Fid>0BXXXXE016A</Fid>
+            <Fid>0BXXXXE017A</Fid>
+            <Fid>0BXXXXE018A</Fid>
+            <Fid>0BXXXXE019A</Fid>
+            <Fid>0BXXXXE020A</Fid>
+            <Fid>0BXXXXE021A</Fid>
+            <Fid>0BXXXXE022A</Fid>
+            <Fid>0BXXXXE023A</Fid>
+            <Fid>0BXXXXE024A</Fid>
+            <Fid>0BXXXXE025A</Fid>
+            <Fid>0BXXXXE026A</Fid>
+            <Fid>0BXXXXE027A</Fid>
+            <Fid>0BXXXXE028A</Fid>
+            <Fid>0BXXXXE029A</Fid>
+            <Fid>0BXXXXE030A</Fid>
+            <Fid>0BXXXXE031A</Fid>
+            <Fid>0BXXXXE032A</Fid>
+            <Fid>0BXXXXE033A</Fid>
+            <Fid>0BXXXXE034A</Fid>
+            <Fid>0BXXXXE035A</Fid>
+            <Fid>0BXXXXE036A</Fid>
+            <Fid>0BXXXXE037A</Fid>
+            <Fid>0BXXXXE038A</Fid>
+            <Fid>0BXXXXE039A</Fid>
+            <Fid>0BXXXXE040A</Fid>
+            <Fid>0BXXXXE041A</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout label="Ellátásra jogosító természetes személy" type="TITLE" wId="FG3_T1">
+                <Layout type="GROUP" wId="FG3_T1_G1">
+                    <Layout type="INLINE" wId="FG3_T1_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T1_G1_I1_IG1">
+                            <Field id="0BXXXXC001A" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_adoazonosito_jel" webLength="3" wId="FG3_T1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T1_G1_I1_IG2">
+                            <Field id="0BXXXXC002A" label="Technikai azonosítója" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_technikai_azonosito" webLength="3" wId="FG3_T1_G1_I1_IG2_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T1_G1_I1_IG3">
+                            <Field id="0BXXXXC003A" label="Társadalombiztosítási/képzett azonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_taj" webLength="3" wId="FG3_T1_G1_I1_IG3_F1" calculated="false" default="false" irids="5" mask="TAJ-###-###-###" maxLength="15" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG3_T1_G2">
+                    <Layout type="INLINE" wId="FG3_T1_G2_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_G2_I1_IG1">
+                            <Field id="0BXXXXC004A" label="Titulusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_titulus" webLength="2" wId="FG3_T1_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T1_G2_I1_IG2">
+                            <Field id="0BXXXXC005A" label="Családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_vnev" webLength="5" wId="FG3_T1_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T1_G2_I1_IG3">
+                            <Field id="0BXXXXC006A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_knev" webLength="5" wId="FG3_T1_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG3_T1_G3">
+                    <Layout type="INLINE" wId="FG3_T1_G3_I1">
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T1_G3_I1_IG1">
+                            <Field id="0BXXXXC007A" label="Születési családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_szul_vnev" webLength="5" wId="FG3_T1_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T1_G3_I1_IG2">
+                            <Field id="0BXXXXC008A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_szul_knev" webLength="5" wId="FG3_T1_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG3_T1_G4">
+                    <Layout type="INLINE" wId="FG3_T1_G4_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_G4_I1_IG1">
+                            <Field id="0BXXXXC009A" label="Születési helye" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_szul_hely" webLength="2" wId="FG3_T1_G4_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_G4_I1_IG2">
+                            <Field id="0BXXXXC010A" label="Születési ideje" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="01_A_szul_ido" webLength="2" wId="FG3_T1_G4_I1_IG2_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_T1_G4_I1_IG3">
+                            <Field id="0BXXXXC011A" label="Anyja születési családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_anyja_szul_vnev" webLength="4" wId="FG3_T1_G4_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_T1_G4_I1_IG4">
+                            <Field id="0BXXXXC012A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_anyja_szul_knev" webLength="4" wId="FG3_T1_G4_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout label="Lakcíme" type="SUBTITLE" wId="FG3_T1_ST5">
+                    <Layout type="GROUP" wId="FG3_T1_ST5_G1">
+                        <Layout type="INLINE" wId="FG3_T1_ST5_G1_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST5_G1_I1_IG1">
+<Field id="0BXXXXC013A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_levelezesi_iranyitosz" webLength="2" wId="FG3_T1_ST5_G1_I1_IG1_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG3_T1_ST5_G1_I1_IG2">
+<Field id="0BXXXXC014A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_levelezesi_varos" webLength="7" wId="FG3_T1_ST5_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T1_ST5_G2">
+                        <Layout type="INLINE" wId="FG3_T1_ST5_G2_I1">
+                            <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T1_ST5_G2_I1_IG1">
+<Field id="0BXXXXC015A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_levelezesi_kozter_nev" webLength="5" wId="FG3_T1_ST5_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T1_ST5_G2_I1_IG2">
+<Field id="0BXXXXC016A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_levelezesi_kozter_jell" webLength="3" wId="FG3_T1_ST5_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T1_ST5_G2_I1_IG3">
+<Field id="0BXXXXC017A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_levelezesi_hazszam" webLength="3" wId="FG3_T1_ST5_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T1_ST5_G3">
+                        <Layout type="INLINE" wId="FG3_T1_ST5_G3_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST5_G3_I1_IG1">
+<Field id="0BXXXXC018A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_levelezesi_epulet" webLength="2" wId="FG3_T1_ST5_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST5_G3_I1_IG2">
+<Field id="0BXXXXC019A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_levelezesi_lepcsohaz" webLength="2" wId="FG3_T1_ST5_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST5_G3_I1_IG3">
+<Field id="0BXXXXC020A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_levelezesi_emelet" webLength="2" wId="FG3_T1_ST5_G3_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST5_G3_I1_IG4">
+<Field id="0BXXXXC021A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_levelezesi_ajto" webLength="2" wId="FG3_T1_ST5_G3_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout label="Tartózkodási helye" type="SUBTITLE" wId="FG3_T1_ST6">
+                    <Layout type="GROUP" wId="FG3_T1_ST6_G1">
+                        <Layout type="INLINE" wId="FG3_T1_ST6_G1_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST6_G1_I1_IG1">
+<Field id="0BXXXXC022A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_tartozkodasi_iranyitosz" webLength="2" wId="FG3_T1_ST6_G1_I1_IG1_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG3_T1_ST6_G1_I1_IG2">
+<Field id="0BXXXXC023A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_tartozkodasi_varos" webLength="7" wId="FG3_T1_ST6_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T1_ST6_G2">
+                        <Layout type="INLINE" wId="FG3_T1_ST6_G2_I1">
+                            <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T1_ST6_G2_I1_IG1">
+<Field id="0BXXXXC024A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_tartozkodasi_kozter_nev" webLength="5" wId="FG3_T1_ST6_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T1_ST6_G2_I1_IG2">
+<Field id="0BXXXXC025A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_tartozkodasi_kozter_jell" webLength="3" wId="FG3_T1_ST6_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T1_ST6_G2_I1_IG3">
+<Field id="0BXXXXC026A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_tartozkodasi_hazszam" webLength="3" wId="FG3_T1_ST6_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T1_ST6_G3">
+                        <Layout type="INLINE" wId="FG3_T1_ST6_G3_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST6_G3_I1_IG1">
+<Field id="0BXXXXC027A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_tartozkodasi_epulet" webLength="2" wId="FG3_T1_ST6_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST6_G3_I1_IG2">
+<Field id="0BXXXXC028A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_tartozkodasi_lepcsohaz" webLength="2" wId="FG3_T1_ST6_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST6_G3_I1_IG3">
+<Field id="0BXXXXC029A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_tartozkodasi_emelet" webLength="2" wId="FG3_T1_ST6_G3_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST6_G3_I1_IG4">
+<Field id="0BXXXXC030A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_tartozkodasi_ajto" webLength="2" wId="FG3_T1_ST6_G3_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout label="Külföldi címe" type="SUBTITLE" wId="FG3_T1_ST7">
+                    <Layout type="GROUP" wId="FG3_T1_ST7_G1">
+                        <Layout type="INLINE" wId="FG3_T1_ST7_G1_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST7_G1_I1_IG1">
+<Field id="0BXXXXC031A" label="Külföldi cím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="01_A_kulfoldi_kulfoldi" webLength="2" wId="FG3_T1_ST7_G1_I1_IG1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG3_T1_ST7_G1_I1_IG2">
+<Field id="0BXXXXC032A" label="Ország" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_orszag" webLength="7" wId="FG3_T1_ST7_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T1_ST7_G2">
+                        <Layout type="INLINE" wId="FG3_T1_ST7_G2_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST7_G2_I1_IG1">
+<Field id="0BXXXXC033A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_iranyitosz" webLength="2" wId="FG3_T1_ST7_G2_I1_IG1_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG3_T1_ST7_G2_I1_IG2">
+<Field id="0BXXXXC034A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_varos" webLength="7" wId="FG3_T1_ST7_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T1_ST7_G3">
+                        <Layout type="INLINE" wId="FG3_T1_ST7_G3_I1">
+                            <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T1_ST7_G3_I1_IG1">
+<Field id="0BXXXXC035A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_kozter_nev" webLength="5" wId="FG3_T1_ST7_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T1_ST7_G3_I1_IG2">
+<Field id="0BXXXXC036A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_kozter_jell" webLength="3" wId="FG3_T1_ST7_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T1_ST7_G3_I1_IG3">
+<Field id="0BXXXXC037A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_hazszam" webLength="3" wId="FG3_T1_ST7_G3_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T1_ST7_G4">
+                        <Layout type="INLINE" wId="FG3_T1_ST7_G4_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST7_G4_I1_IG1">
+<Field id="0BXXXXC038A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_epulet" webLength="2" wId="FG3_T1_ST7_G4_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST7_G4_I1_IG2">
+<Field id="0BXXXXC039A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_lepcsohaz" webLength="2" wId="FG3_T1_ST7_G4_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST7_G4_I1_IG3">
+<Field id="0BXXXXC040A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_emelet" webLength="2" wId="FG3_T1_ST7_G4_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T1_ST7_G4_I1_IG4">
+<Field id="0BXXXXC041A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_A_kulfoldi_ajto" webLength="2" wId="FG3_T1_ST7_G4_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Családi pótlék" type="SUBTITLE" wId="FG3_ST2">
+                <Layout label="Családi pótlék jogosultságának" type="TITLEGROUP" wId="FG3_ST2_TG1">
+                    <Layout type="GROUP" wId="FG3_ST2_TG1_G1">
+                        <Layout type="INLINE" wId="FG3_ST2_TG1_G1_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST2_TG1_G1_I1_IG1">
+<Field id="0BXXXXD001A" label="kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="01_B_csaladi_kezdet" webLength="2" wId="FG3_ST2_TG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST2_TG1_G1_I1_IG2">
+<Field id="0BXXXXD002A" label="vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="01_B_csaladi_veg" webLength="2" wId="FG3_ST2_TG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG3_ST2_H2">
+                    <Field id="0BXXXXD004A" label="Jogosulatlan családi pótlék miatt törlés" labelGrid="10" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="01_B_csaladi_torlese" webLength="2" wId="FG3_ST2_H2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                </Layout>
+                <Layout label="Jogosulatlan időszak" type="TITLEGROUP" wId="FG3_ST2_TG3">
+                    <Layout type="GROUP" wId="FG3_ST2_TG3_G1">
+                        <Layout type="INLINE" wId="FG3_ST2_TG3_G1_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST2_TG3_G1_I1_IG1">
+<Field id="0BXXXXD00501A" label="kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="01_B_nem_jogos_csaladi_kezdet" webLength="2" wId="FG3_ST2_TG3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST2_TG3_G1_I1_IG2">
+<Field id="0BXXXXD00502A" label="vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="01_B_nem_jogos_csaladi_veg" webLength="2" wId="FG3_ST2_TG3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG3_ST2_H4">
+                    <Field id="0BXXXXD006A" label="Osztott családi pótlék" labelGrid="10" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="01_B_osztott_csaladi" webLength="2" wId="FG3_ST2_H4_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG3_ST2_H5">
+                    <Field id="0BXXXXD007A" label="Igénylő egyedülálló" labelGrid="10" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="01_B_igenylo_egyedulallo" webLength="2" wId="FG3_ST2_H5_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG3_ST2_H6">
+                    <Field id="0BXXXXD00500A" label="Tanulói, hallgatói jogviszony fennállása" labelGrid="10" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="01_B_tanuloi_jogviszony" webLength="2" wId="FG3_ST2_H6_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                </Layout>
+                <Layout label="Családi pótlékra való jogosultság" type="TITLEGROUP" wId="FG3_ST2_TG7">
+                    <Layout type="GROUP" wId="FG3_ST2_TG7_G1">
+                        <Layout type="INLINE" wId="FG3_ST2_TG7_G1_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST2_TG7_G1_I1_IG1">
+<Field id="0BXXXXD00503A" label="Jogcíme" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="01_B_csaladi_jogcim" webLength="2" wId="FG3_ST2_TG7_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="2" metaType="1" validation="true" valuesListIndex="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG3_ST2_TG7_G1_I1_IG2">
+<Field id="0BXXXXD00504A" label="leírása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_B_csaladi_jogc_leiras" webLength="10" wId="FG3_ST2_TG7_G1_I1_IG2_F1" calculated="true" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Ellátásban részesülő által megadott természetes személy" type="TITLE" wId="FG3_T3">
+                <Layout type="GROUP" wId="FG3_T3_G1">
+                    <Layout type="INLINE" wId="FG3_T3_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T3_G1_I1_IG1">
+                            <Field id="0BXXXXE001A" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_adoazonosito_jel" webLength="3" wId="FG3_T3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T3_G1_I1_IG2">
+                            <Field id="0BXXXXE002A" label="Technikai azonosítója" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_technikai_azonosito" webLength="3" wId="FG3_T3_G1_I1_IG2_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T3_G1_I1_IG3">
+                            <Field id="0BXXXXE003A" label="Társadalombiztosítási/képzett azonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_taj" webLength="3" wId="FG3_T3_G1_I1_IG3_F1" calculated="false" default="false" irids="5" mask="TAJ-###-###-###" maxLength="15" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG3_T3_G2">
+                    <Layout type="INLINE" wId="FG3_T3_G2_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_G2_I1_IG1">
+                            <Field id="0BXXXXE004A" label="Titulusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_titulus" webLength="2" wId="FG3_T3_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T3_G2_I1_IG2">
+                            <Field id="0BXXXXE005A" label="Családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_vnev" webLength="5" wId="FG3_T3_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T3_G2_I1_IG3">
+                            <Field id="0BXXXXE006A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_knev" webLength="5" wId="FG3_T3_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG3_T3_G3">
+                    <Layout type="INLINE" wId="FG3_T3_G3_I1">
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T3_G3_I1_IG1">
+                            <Field id="0BXXXXE007A" label="Születési családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_szul_vnev" webLength="5" wId="FG3_T3_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T3_G3_I1_IG2">
+                            <Field id="0BXXXXE008A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_szul_knev" webLength="5" wId="FG3_T3_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG3_T3_G4">
+                    <Layout type="INLINE" wId="FG3_T3_G4_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_G4_I1_IG1">
+                            <Field id="0BXXXXE009A" label="Születési helye" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_szul_hely" webLength="2" wId="FG3_T3_G4_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_G4_I1_IG2">
+                            <Field id="0BXXXXE010A" label="Születési ideje" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="01_C_szul_ido" webLength="2" wId="FG3_T3_G4_I1_IG2_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_T3_G4_I1_IG3">
+                            <Field id="0BXXXXE011A" label="Anyja születési családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_anyja_szul_vnev" webLength="4" wId="FG3_T3_G4_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_T3_G4_I1_IG4">
+                            <Field id="0BXXXXE012A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_anyja_szul_knev" webLength="4" wId="FG3_T3_G4_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout label="Lakcíme" type="SUBTITLE" wId="FG3_T3_ST5">
+                    <Layout type="GROUP" wId="FG3_T3_ST5_G1">
+                        <Layout type="INLINE" wId="FG3_T3_ST5_G1_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST5_G1_I1_IG1">
+<Field id="0BXXXXE013A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_levelezesi_iranyitosz" webLength="2" wId="FG3_T3_ST5_G1_I1_IG1_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG3_T3_ST5_G1_I1_IG2">
+<Field id="0BXXXXE014A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_levelezesi_varos" webLength="7" wId="FG3_T3_ST5_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T3_ST5_G2">
+                        <Layout type="INLINE" wId="FG3_T3_ST5_G2_I1">
+                            <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T3_ST5_G2_I1_IG1">
+<Field id="0BXXXXE015A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_levelezesi_kozter_nev" webLength="5" wId="FG3_T3_ST5_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T3_ST5_G2_I1_IG2">
+<Field id="0BXXXXE016A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_levelezesi_kozter_jell" webLength="3" wId="FG3_T3_ST5_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T3_ST5_G2_I1_IG3">
+<Field id="0BXXXXE017A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_levelezesi_hazszam" webLength="3" wId="FG3_T3_ST5_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T3_ST5_G3">
+                        <Layout type="INLINE" wId="FG3_T3_ST5_G3_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST5_G3_I1_IG1">
+<Field id="0BXXXXE018A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_levelezesi_epulet" webLength="2" wId="FG3_T3_ST5_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST5_G3_I1_IG2">
+<Field id="0BXXXXE019A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_levelezesi_lepcsohaz" webLength="2" wId="FG3_T3_ST5_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST5_G3_I1_IG3">
+<Field id="0BXXXXE020A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_levelezesi_emelet" webLength="2" wId="FG3_T3_ST5_G3_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST5_G3_I1_IG4">
+<Field id="0BXXXXE021A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_levelezesi_ajto" webLength="2" wId="FG3_T3_ST5_G3_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout label="Tartózkodási helye" type="SUBTITLE" wId="FG3_T3_ST6">
+                    <Layout type="GROUP" wId="FG3_T3_ST6_G1">
+                        <Layout type="INLINE" wId="FG3_T3_ST6_G1_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST6_G1_I1_IG1">
+<Field id="0BXXXXE022A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_tartozkodasi_iranyitosz" webLength="2" wId="FG3_T3_ST6_G1_I1_IG1_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG3_T3_ST6_G1_I1_IG2">
+<Field id="0BXXXXE023A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_tartozkodasi_varos" webLength="7" wId="FG3_T3_ST6_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T3_ST6_G2">
+                        <Layout type="INLINE" wId="FG3_T3_ST6_G2_I1">
+                            <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T3_ST6_G2_I1_IG1">
+<Field id="0BXXXXE024A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_tartozkodasi_kozter_nev" webLength="5" wId="FG3_T3_ST6_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T3_ST6_G2_I1_IG2">
+<Field id="0BXXXXE025A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_tartozkodasi_kozter_jell" webLength="3" wId="FG3_T3_ST6_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T3_ST6_G2_I1_IG3">
+<Field id="0BXXXXE026A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_tartozkodasi_hazszam" webLength="3" wId="FG3_T3_ST6_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T3_ST6_G3">
+                        <Layout type="INLINE" wId="FG3_T3_ST6_G3_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST6_G3_I1_IG1">
+<Field id="0BXXXXE027A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_tartozkodasi_epulet" webLength="2" wId="FG3_T3_ST6_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST6_G3_I1_IG2">
+<Field id="0BXXXXE028A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_tartozkodasi_lepcsohaz" webLength="2" wId="FG3_T3_ST6_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST6_G3_I1_IG3">
+<Field id="0BXXXXE029A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_tartozkodasi_emelet" webLength="2" wId="FG3_T3_ST6_G3_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST6_G3_I1_IG4">
+<Field id="0BXXXXE030A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_tartozkodasi_ajto" webLength="2" wId="FG3_T3_ST6_G3_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout label="Külföldi címe" type="SUBTITLE" wId="FG3_T3_ST7">
+                    <Layout type="GROUP" wId="FG3_T3_ST7_G1">
+                        <Layout type="INLINE" wId="FG3_T3_ST7_G1_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST7_G1_I1_IG1">
+<Field id="0BXXXXE031A" label="Külföldi cím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="01_C_kulfoldi_kulfoldi" webLength="2" wId="FG3_T3_ST7_G1_I1_IG1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG3_T3_ST7_G1_I1_IG2">
+<Field id="0BXXXXE032A" label="Ország" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_orszag" webLength="7" wId="FG3_T3_ST7_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T3_ST7_G2">
+                        <Layout type="INLINE" wId="FG3_T3_ST7_G2_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST7_G2_I1_IG1">
+<Field id="0BXXXXE033A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_iranyitosz" webLength="2" wId="FG3_T3_ST7_G2_I1_IG1_F1" calculated="false" default="false" irids="8" mask="###############" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG3_T3_ST7_G2_I1_IG2">
+<Field id="0BXXXXE034A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_varos" webLength="7" wId="FG3_T3_ST7_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T3_ST7_G3">
+                        <Layout type="INLINE" wId="FG3_T3_ST7_G3_I1">
+                            <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T3_ST7_G3_I1_IG1">
+<Field id="0BXXXXE035A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_kozter_nev" webLength="5" wId="FG3_T3_ST7_G3_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T3_ST7_G3_I1_IG2">
+<Field id="0BXXXXE036A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_kozter_jell" webLength="3" wId="FG3_T3_ST7_G3_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T3_ST7_G3_I1_IG3">
+<Field id="0BXXXXE037A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_hazszam" webLength="3" wId="FG3_T3_ST7_G3_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                    <Layout type="GROUP" wId="FG3_T3_ST7_G4">
+                        <Layout type="INLINE" wId="FG3_T3_ST7_G4_I1">
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST7_G4_I1_IG1">
+<Field id="0BXXXXE038A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_epulet" webLength="2" wId="FG3_T3_ST7_G4_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST7_G4_I1_IG2">
+<Field id="0BXXXXE039A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_lepcsohaz" webLength="2" wId="FG3_T3_ST7_G4_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST7_G4_I1_IG3">
+<Field id="0BXXXXE040A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_emelet" webLength="2" wId="FG3_T3_ST7_G4_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                            <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_T3_ST7_G4_I1_IG4">
+<Field id="0BXXXXE041A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_C_kulfoldi_ajto" webLength="2" wId="FG3_T3_ST7_G4_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="15" metaType="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="További személy adatainak hozzáadása"/>
+                <Text id="900001" value="Személy adatainak törlése"/>
+                <Text id="900002" value=". személy"/>
+            </Language>
+        </Languages>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120001" leaf="true" name="Ellátásban részesülő természetes személyenkénti összesítő" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120003</FieldGroupId>
+                    <FieldGroupId>120026</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120026</SearchFieldGroupId>
+        <ValuesList id="-1923524757" index="1">
+            <List>01=gyermek után</List>
+            <List>02=saját jogon</List>
+            <List>03=Cst. 4. § f) pontja szerint tartósan beteg, súlyos fogyatékos gyermek után</List>
+            <List>04=Cst. 4. § f) pontja szerint tartósan beteg, súlyos fogyatékos személy saját jogon</List>
+            <List>05=csak a családi pótlék beszámítására jogosító személy</List>
+            <List>06=gyermek után - vér szerinti vagy örökbefogadó szülő</List>
+            <List>07=gyermek után – gyám vagy nevelőszülő, vagy házastárs, élettárs</List>
+            <List>08=Cst. 4.§ f) pontja szerint tartósan beteg, súlyos fogyatékos gyermek után - vér szerinti vagy örökbefogadó szülő</List>
+            <List>09=Cst. 4.§ f) pontja szerint tartósan beteg, súlyos fogyatékos gyermek után - gyám vagy nevelőszülő, vagy házastárs, élettárs</List>
+            <List>10=csak a családi pótlék beszámítására jogosító személy – vér szerinti vagy örökbefogadó szülő</List>
+            <List>11=csak a családi pótlék beszámítására jogosító személy – gyám vagy nevelőszülő, vagy házastárs, élettárs</List>
+            <Value>01</Value>
+            <Value>02</Value>
+            <Value>03</Value>
+            <Value>04</Value>
+            <Value>05</Value>
+            <Value>06</Value>
+            <Value>07</Value>
+            <Value>08</Value>
+            <Value>09</Value>
+            <Value>10</Value>
+            <Value>11</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
